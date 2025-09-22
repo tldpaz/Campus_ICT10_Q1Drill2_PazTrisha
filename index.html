@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Drill 2: Working on Strings</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #fafbfc; }
+        h1 { font-size: 2em; margin-bottom: 0.5em; }
+        .container { max-width: 700px; margin: auto; }
+        .input-group { margin-bottom: 1em; }
+        label { display: block; margin-bottom: 0.3em; }
+        input[type="text"], input[type="number"] {
+            width: 300px; padding: 8px; font-size: 1em; border: 1px solid #ccc; border-radius: 4px;
+        }
+        button { padding: 8px 18px; font-size: 1em; border: none; border-radius: 4px; background: #4f46e5; color: #fff; cursor: pointer; }
+        button:hover { background: #3730a3; }
+        .output-area {
+            margin-top: 2em;
+            background: #f3f4f6;
+            border-radius: 8px;
+            padding: 1.5em;
+            font-size: 1.1em;
+            color: #222;
+        }
+        .profile-title { font-weight: bold; margin-bottom: 0.5em; }
+        .icon { color: #4f46e5; margin-right: 0.5em; }
+        .note-icon { color: #e11d48; margin-right: 0.3em; }
+        .notes { margin-top: 1em; }
+        pre { margin: 0; font-family: inherit; background: none; }
+    </style>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fa-solid fa-address-card icon"></i>String Showcase: My Basic Info</h1>
+        <div class="input-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Enter your name">
+        </div>
+        <div class="input-group">
+            <label for="age">Age:</label>
+            <input type="number" id="age" placeholder="Enter your age">
+        </div>
+        <div class="input-group">
+            <label for="school">School:</label>
+            <input type="text" id="school" placeholder="Enter your school">
+        </div>
+        <button id="generate-btn">Generate Message</button>
+
+        <div id="output" class="output-area"></div>
+    </div>
+
+    <py-config>
+    [[fetch]]
+    files = ["main.py"]
+    </py-config>
+    <script type="py" src="main.py"></script>
+    <py-script>
+print("MAAM IM SORRY AYOKO NA GALIT NA AKO DITO DI GUMAGANA AYOKO NA MAM IM SORRY PASENSYA NA PO GOMEN GOMENSAI SENSEI ARIGATOU GOZAIMASU")
+</py-script>
+</body>
+</html>
